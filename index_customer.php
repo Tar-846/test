@@ -2,7 +2,7 @@
 <?php
 require_once "db.php";
 
-// สร้างรหัสลูกค้าอัตโนมัติ
+// สร้างรหัสลูกค้าครับ
 $sql = "SELECT customer_id
         FROM customer_tbl
         WHERE customer_id LIKE 'CUS%'
@@ -24,7 +24,7 @@ if ($lastCustomer) {
 $newCustomerID = "CUS" . str_pad($number, 3, "0", STR_PAD_LEFT);
 
 
-// เพิ่มข้อมูลลูกค้า
+// เพิ่มข้อมูลลูกค้าที่น่ารัก
 if (isset($_POST['save'])) {
     $sql = "INSERT INTO customer_tbl
             (customer_id, customer_name, customer_addrass, customer_phone)
