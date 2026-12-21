@@ -1,0 +1,305 @@
+
+/* =====================================
+   PROFESSIONAL DARK MODERN THEME
+   STORE MANAGEMENT SYSTEM
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #111827;
+    color: #E5E7EB;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   HEADINGS
+===================================== */
+
+h1 {
+    color: #F9FAFB;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #F3F4F6;
+    font-size: 21px;
+    margin: 28px 0 18px;
+}
+
+h3 {
+    color: #F9FAFB;
+}
+
+/* =====================================
+   MENU
+===================================== */
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #1F2937;
+    padding: 16px 20px;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.menu a {
+    color: #9CA3AF;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background: #2563EB;
+    color: white;
+}
+
+/* =====================================
+   FORM
+===================================== */
+
+form:not([onsubmit]) {
+    background: #1F2937;
+    padding: 25px;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: inline-block;
+    color: #D1D5DB;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+/* =====================================
+   INPUT & SELECT
+===================================== */
+
+input:not([type="hidden"]),
+select {
+    width: 100%;
+    padding: 12px 14px;
+    background: #111827;
+    border: 1px solid #4B5563;
+    border-radius: 8px;
+    color: #F9FAFB;
+    margin-top: 5px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+
+input[readonly] {
+    background: #273449;
+    color: #9CA3AF;
+    cursor: not-allowed;
+}
+
+select option {
+    background: #1F2937;
+    color: white;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+button {
+    background: #2563EB;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1D4ED8;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ปุ่มลบ */
+
+form[onsubmit] button {
+    background: #DC2626;
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+form[onsubmit] button:hover {
+    background: #B91C1C;
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1F2937;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 18px;
+}
+
+th {
+    background: #26364D;
+    color: #F9FAFB;
+    padding: 15px 12px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+td {
+    padding: 13px 12px;
+    text-align: center;
+    border-bottom: 1px solid #374151;
+    color: #D1D5DB;
+    font-size: 14px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) td {
+    background: #222F40;
+}
+
+tr:hover td {
+    background: #293B54;
+}
+
+/* =====================================
+   LINKS
+===================================== */
+
+a {
+    color: #60A5FA;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #93C5FD;
+}
+
+/* =====================================
+   DASHBOARD CARDS
+===================================== */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(200px, 1fr)
+    );
+    gap: 20px;
+    margin: 25px 0 35px;
+}
+
+.card {
+    background: #1F2937;
+    padding: 25px;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #3B82F6;
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #9CA3AF;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #60A5FA;
+    font-size: 27px;
+    margin: 0;
+}
+
+/* =====================================
+   DIVIDER
+===================================== */
+
+hr {
+    border: none;
+    border-top: 1px solid #374151;
+    margin: 30px 0;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .menu {
+        padding: 12px;
+    }
+
+    .menu a {
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    form:not([onsubmit]) {
+        padding: 18px;
+    }
+
+}
